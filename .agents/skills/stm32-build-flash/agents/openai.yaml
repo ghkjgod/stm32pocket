@@ -1,0 +1,6 @@
+interface:
+  display_name: "STM32 Build & Flash"
+  short_description: "Build, flash, and verify STM32 firmware"
+  default_prompt: "Use $stm32-build-flash to configure, build, flash, and verify this STM32 project."
+policy:
+  allow_implicit_invocation: true

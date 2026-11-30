@@ -1,0 +1,5 @@
+[submodule "third_party/u8g2"]
+	path = third_party/u8g2
+	url = https://github.com/olikraus/u8g2.git
+	branch = master
+	shallow = true

@@ -1,0 +1,5 @@
+/build/
+/tmp/
+/esp32s3_peer_firmware/build/
+/esp32s3_peer_firmware/sdkconfig
+/test_logs/
